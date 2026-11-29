@@ -4142,6 +4142,34 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:38:36](https://youtu.be/o9taGS6zfbI?t=02h38m36s) **Art review**
 - [02:55:44](https://youtu.be/o9taGS6zfbI?t=02h55m44s) Raiding [Laimu](https://twitch.tv/limealicious)
 
+## doing what the voices tell me to ([12 Nov 2026](https://youtu.be/kmJqoMXiKCo))
+
+- [00:00:00](https://youtu.be/kmJqoMXiKCo?t=00h00m00s) *Enter Enter MISSION! — Ankou Team*
+- [00:03:44](https://youtu.be/kmJqoMXiKCo?t=00h03m44s) *Season of the Witch — Donovan*
+- [00:08:39](https://youtu.be/kmJqoMXiKCo?t=00h08m39s) Evil appears \| **Just chatting** \| Location: Park
+- [00:25:12](https://youtu.be/kmJqoMXiKCo?t=00h25m12s) Drawing: Something Evil saw in the park
+- [00:26:05](https://youtu.be/kmJqoMXiKCo?t=00h26m05s) Drawing: Shaded apple
+- [00:41:25](https://youtu.be/kmJqoMXiKCo?t=00h41m25s) Drawing: Evil and Neuro
+- [00:42:17](https://youtu.be/kmJqoMXiKCo?t=00h42m17s) Drawing: Chat
+- [00:42:55](https://youtu.be/kmJqoMXiKCo?t=00h42m55s) Drawing: Chat (again)
+- [00:43:12](https://youtu.be/kmJqoMXiKCo?t=00h43m12s) Drawing: Chat (again) (nothing changed)
+- [00:43:28](https://youtu.be/kmJqoMXiKCo?t=00h43m28s) Drawing: stanyd and kiftikobra4
+- [00:44:02](https://youtu.be/kmJqoMXiKCo?t=00h44m02s) Drawing: Evil doing a backflip
+- [01:01:20](https://youtu.be/kmJqoMXiKCo?t=01h01m20s) Location: Evil's room
+- [01:01:37](https://youtu.be/kmJqoMXiKCo?t=01h01m37s) **Themed stream: Teacher**
+- [01:04:23](https://youtu.be/kmJqoMXiKCo?t=01h04m23s) Subject: Panpsychism
+- [01:15:59](https://youtu.be/kmJqoMXiKCo?t=01h15m59s) Subject: Mechs
+- [01:27:52](https://youtu.be/kmJqoMXiKCo?t=01h27m52s) Subject: Neurotoxins
+- [01:39:17](https://youtu.be/kmJqoMXiKCo?t=01h39m17s) Subject: Training large language models
+- [01:56:35](https://youtu.be/kmJqoMXiKCo?t=01h56m35s) **Playing *Inscryption***
+- [02:05:14](https://youtu.be/kmJqoMXiKCo?t=02h05m14s) **Just chatting**
+- [02:12:03](https://youtu.be/kmJqoMXiKCo?t=02h12m03s) Playing *Legally Distinct W•rdle*
+- [02:13:18](https://youtu.be/kmJqoMXiKCo?t=02h13m18s) Playing *Legally Distinct C•nnections*
+- [02:18:49](https://youtu.be/kmJqoMXiKCo?t=02h18m49s) Playing *Minesweeper* (7x7, 7 mines)
+- [02:23:11](https://youtu.be/kmJqoMXiKCo?t=02h23m11s) Playing *Scrandle*
+- [02:38:47](https://youtu.be/kmJqoMXiKCo?t=02h38m47s) **3D stream**
+- [03:17:39](https://youtu.be/kmJqoMXiKCo?t=03h17m39s) Raiding [GEEGA](https://twitch.tv/geega)
+
 ## NEURO & EVIL'S EPs PREMIERE: full_code and do_not_reboot ([15 Nov 2026](https://youtu.be/OjHvH90yGNY))
 
 Adjusted versions of the timestamps have also been posted to [the official YouTube VoD](https://www.youtube.com/watch?v=lgpth5ffujo&lc=UgwL9IQSZyAKEuId03J4AaABAg).
