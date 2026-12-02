@@ -4170,6 +4170,24 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:38:47](https://youtu.be/kmJqoMXiKCo?t=02h38m47s) **3D stream**
 - [03:17:39](https://youtu.be/kmJqoMXiKCo?t=03h17m39s) Raiding [GEEGA](https://twitch.tv/geega)
 
+## THE RETURN OF UNO!! neuro w/@LeeandLie @GEEGA @MataraKan ([14 Nov 2026](https://youtu.be/_5r-XJZfMk4))
+
+- [00:00:00](https://youtu.be/_5r-XJZfMk4?t=00h00m00s) *Burning Men's Soul — Taku Iwasaki*
+- [00:02:22](https://youtu.be/_5r-XJZfMk4?t=00h02m22s) *Heat abnormal — Iyowa*
+- [00:06:21](https://youtu.be/_5r-XJZfMk4?t=00h06m21s) Neuro appears \| **Just chatting**
+- [00:17:59](https://youtu.be/_5r-XJZfMk4?t=00h17m59s) AmaLee joins
+- [00:20:02](https://youtu.be/_5r-XJZfMk4?t=00h20m02s) GEEGA joins
+- [00:21:04](https://youtu.be/_5r-XJZfMk4?t=00h21m04s) Matara joins
+- [00:27:35](https://youtu.be/_5r-XJZfMk4?t=00h27m35s) About Neuro's full name
+- [00:32:45](https://youtu.be/_5r-XJZfMk4?t=00h32m45s) **Playing *UNO***
+- [00:41:35](https://youtu.be/_5r-XJZfMk4?t=00h41m35s) 6 rounds (default rules)
+- [00:50:31](https://youtu.be/_5r-XJZfMk4?t=00h50m31s) About Neuro playing *Age of Empires II*
+- [01:17:21](https://youtu.be/_5r-XJZfMk4?t=01h17m21s) 7 rounds (house rules: Jump-In)
+- [01:43:09](https://youtu.be/_5r-XJZfMk4?t=01h43m09s) 8 rounds (default rules)
+- [02:35:09](https://youtu.be/_5r-XJZfMk4?t=02h35m09s) **Just chatting**
+- [02:59:06](https://youtu.be/_5r-XJZfMk4?t=02h59m06s) AmaLee, GEEGA and Matara leave
+- [03:00:39](https://youtu.be/_5r-XJZfMk4?t=03h00m39s) Raiding [Matara](https://twitch.tv/matarakan)
+
 ## NEURO & EVIL'S EPs PREMIERE: full_code and do_not_reboot ([15 Nov 2026](https://youtu.be/OjHvH90yGNY))
 
 Adjusted versions of the timestamps have also been posted to [the official YouTube VoD](https://www.youtube.com/watch?v=lgpth5ffujo&lc=UgwL9IQSZyAKEuId03J4AaABAg).
