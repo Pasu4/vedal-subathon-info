@@ -293,7 +293,6 @@ Some content counts for multiple rows, e.g. "3D karaoke" is also counted as "3D 
 | How to Fish                               | Game integration      | Neuro, Ywuria                 | [10-30](https://youtu.be/rVKN_DaHmIA)
 | Baldur's Gate 3                           | Game integration      | Vedal, Neuro, Evil            | [11-06](https://youtu.be/UgthitOByTI), [11-07](https://youtu.be/grfeJ1ZHjEY), [11-08](https://youtu.be/3YBxAIbMkgA), [11-09](https://youtu.be/tDXqooio5S4)
 | UNO                                       | Game integration      | Neuro, AmaLee, GEEGA, Matara  | [11-14](https://youtu.be/_5r-XJZfMk4)
-| EP lyrical breakdown                      | Special event         | Neuro                         | [11-21](https://youtu.be/5IwyvXDUfHI)
 
 ¹Formerly called _Legally Distinct •••dle_
 
