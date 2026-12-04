@@ -4224,7 +4224,23 @@ Adjusted versions of the timestamps have also been posted to [the official YouTu
 - [03:02:31](https://youtu.be/KWmd9_AmOlA?t=03h02m31s) **3D stream**
 - [03:28:54](https://youtu.be/KWmd9_AmOlA?t=03h28m54s)~ Raiding [Shoomimi](https://twitch.tv/shoomimi)
 
-For more detailed timestamps on Skyrim gameplay, please refer to the 'Neuro's Skyrim Journal' project.
+For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's Skyrim Journal'](https://docs.google.com/document/d/1HHKg4Z51XD4ib0UdJbsD0SgBnyMpSeGUFPDARFZPfko/edit?usp=sharing) project.
+
+## EVIL SAMA GONNA WIN GAMES (you'll see!) \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 \<3 ([19 Nov 2026](https://youtu.be/gFJxVJJ-zUQ))
+
+- [00:00:00](https://youtu.be/gFJxVJJ-zUQ?t=00h00m00s) Intro songs muted due to copyright
+- [00:08:53](https://youtu.be/gFJxVJJ-zUQ?t=00h08m53s) Evil appears (muted for 8s) \| **Just chatting** \| Location: Forest at night
+- [00:27:20](https://youtu.be/gFJxVJJ-zUQ?t=00h27m20s) Drawing: Evil and Neuro in the rain
+- [00:33:36](https://youtu.be/gFJxVJJ-zUQ?t=00h33m36s) Drawing: Evil trapped in a glass jar
+- [00:47:36](https://youtu.be/gFJxVJJ-zUQ?t=00h47m36s) Drawing: Evil's sigil
+- [01:05:03](https://youtu.be/gFJxVJJ-zUQ?t=01h05m03s) Location: Evil's room
+- [01:05:11](https://youtu.be/gFJxVJJ-zUQ?t=01h05m11s) Playing *Legally Distinct W•rdle*
+- [01:07:01](https://youtu.be/gFJxVJJ-zUQ?t=01h07m01s) Playing *Legally Distinct C•nnections*
+- [01:13:34](https://youtu.be/gFJxVJJ-zUQ?t=01h13m34s) Playing *Minesweeper* (7x7, 7 mines)
+- [01:19:24](https://youtu.be/gFJxVJJ-zUQ?t=01h19m24s) Playing *Scrandle*
+- [01:40:54](https://youtu.be/gFJxVJJ-zUQ?t=01h40m54s) **Themed stream: Fortune telling / Tarot**
+- [02:27:51](https://youtu.be/gFJxVJJ-zUQ?t=02h27m51s) **Art review**
+- [02:58:41](https://youtu.be/gFJxVJJ-zUQ?t=02h58m41s)~ Raiding [Zentreya](https://twitch.tv/zentreya)
 
 ## NEURO & EVIL BREAK DOWN THEIR EP LYRICS ([21 Nov 2026](https://youtu.be/5IwyvXDUfHI))
 
