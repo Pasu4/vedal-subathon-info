@@ -4206,6 +4206,26 @@ Adjusted versions of the timestamps have also been posted to [the official YouTu
 - [00:40:32](https://youtu.be/OjHvH90yGNY?t=00h40m32s) *Online — Evil Neuro* (music: SixteenInMono, Lyrics: KaguP & QueenPB)
 - [00:44:44](https://youtu.be/OjHvH90yGNY?t=00h44m44s) *5032 — Evil Neuro* (music: DM Dokuro, guitar: Goth Club Holiday)
 
+## MISS ME? Neuro-sama's back! ([17 Nov 2026](https://youtu.be/KWmd9_AmOlA))
+
+- [00:00:00](https://youtu.be/KWmd9_AmOlA?t=00h00m00s) *As Above, So Below — Essenger & Cryoshell*
+- [00:03:07](https://youtu.be/KWmd9_AmOlA?t=00h03m07s) *Crazy — Patsy Cline*
+- [00:05:52](https://youtu.be/KWmd9_AmOlA?t=00h05m52s) Neuro appears \| **Just chatting** \| Location: Forest
+- [00:41:23](https://youtu.be/KWmd9_AmOlA?t=00h41m23s) Drawing: Abstract
+- [00:42:00](https://youtu.be/KWmd9_AmOlA?t=00h42m00s) Drawing: Non-abstract
+- [00:43:30](https://youtu.be/KWmd9_AmOlA?t=00h43m30s) Drawing: Non-cringe NFT
+- [01:04:51](https://youtu.be/KWmd9_AmOlA?t=01h04m51s) Location: Neuro's room
+- [01:07:14](https://youtu.be/KWmd9_AmOlA?t=01h07m14s) Playing *Legally Distinct W•rdle*
+- [01:08:23](https://youtu.be/KWmd9_AmOlA?t=01h08m23s) Playing *Legally Distinct C•nnections*
+- [01:10:35](https://youtu.be/KWmd9_AmOlA?t=01h10m35s) Playing *Minesweeper* (7x7, 7 mines)
+- [01:11:52](https://youtu.be/KWmd9_AmOlA?t=01h11m52s) Playing *Scrandle*
+- [01:24:28](https://youtu.be/KWmd9_AmOlA?t=01h24m28s) **Playing *The Elder Scrolls V: Skyrim***
+- [02:32:28](https://youtu.be/KWmd9_AmOlA?t=02h32m28s) **Art review**
+- [03:02:31](https://youtu.be/KWmd9_AmOlA?t=03h02m31s) **3D stream**
+- [03:28:54](https://youtu.be/KWmd9_AmOlA?t=03h28m54s)~ Raiding [Shoomimi](https://twitch.tv/shoomimi)
+
+For more detailed timestamps on Skyrim gameplay, please refer to the 'Neuro's Skyrim Journal' project.
+
 ## NEURO & EVIL BREAK DOWN THEIR EP LYRICS ([21 Nov 2026](https://youtu.be/5IwyvXDUfHI))
 
 - [00:00:00](https://youtu.be/5IwyvXDUfHI?t=00h00m00s) *Riptide — Vancy Joy*
