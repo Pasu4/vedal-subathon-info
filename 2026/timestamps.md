@@ -4123,7 +4123,7 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [03:24:27](https://youtu.be/tDXqooio5S4?t=03h24m27s) Looking for raid target
 - [03:25:33](https://youtu.be/tDXqooio5S4?t=03h25m33s)~ Raiding [Matara](https://twitch.tv/matarakan)
 
-## Grabbing the world by its teapots (I have weak arms) ([10 Nov 2026](https://youtu.be/o9taGS6zfbI))
+## Grabbing the world by its teapots (I have weak arms) - soon i'll be a few kg heavier ([10 Nov 2026](https://youtu.be/o9taGS6zfbI))
 
 - [00:00:00](https://youtu.be/o9taGS6zfbI?t=00h00m00s) *Empurple — Nightcord at __25:00*
 - [00:02:54](https://youtu.be/o9taGS6zfbI?t=00h02m54s) *String Theocracy — Mili*

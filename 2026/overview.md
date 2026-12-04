@@ -183,7 +183,7 @@ Participants are ordered by the time they appeared on stream.
 | [07 Nov 2026](https://youtu.be/grfeJ1ZHjEY) | BALDURS GATE 3 MARATHON !!!! ACT 1 !!!! DAY 2 !!!! NEURO AND EVIL AND VEDAL | Marathon      | Vedal, Neuro, Evil                    | -
 | [08 Nov 2026](https://youtu.be/3YBxAIbMkgA) | BALDURS GATE 3 MARATHON !!!! ACT 1 !!!! DAY 3 !!!! NEURO AND EVIL AND VEDAL | Marathon      | Vedal, Neuro, Evil                    | -
 | [09 Nov 2026](https://youtu.be/tDXqooio5S4) | BALDURS GATE 3 MARATHON !!!! ACT 1 FINALE !!!! NEURO AND EVIL AND VEDAL | Marathon          | Vedal, Neuro, Evil                    | [Matara](https://twitch.tv/matarakan)
-| [10 Nov 2026](https://youtu.be/o9taGS6zfbI) | Grabbing the world by its teapots (I have weak arms)                | Variety               | Neuro                                 | [Laimu](https://twitch.tv/limealicious)
+| [10 Nov 2026](https://youtu.be/o9taGS6zfbI) | Grabbing the world by its teapots (I have weak arms) - soon i'll be a few kg heavier | Variety | Neuro                              | [Laimu](https://twitch.tv/limealicious)
 | [12 Nov 2026](https://youtu.be/kmJqoMXiKCo) | doing what the voices tell me to                                    | Just chatting         | Evil                                  | [GEEGA](https://twitch.tv/geega)
 | [14 Nov 2026](https://youtu.be/_5r-XJZfMk4) | THE RETURN OF UNO!! neuro w/[@LeeandLie](https://twitch.tv/amalee) [@GEEGA](https://twitch.tv/geega) [@MataraKan](https://twitch.tv/matarakan) | Gaming collab | Neuro, AmaLee, GEEGA, Matara | [Matara](https://twitch.tv/matarakan)
 | [15 Nov 2026](https://youtu.be/OjHvH90yGNY) | NEURO & EVIL'S EPs PREMIERE: full_code and do_not_reboot            | Special event         | -                                     | -
