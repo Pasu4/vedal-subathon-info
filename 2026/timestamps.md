@@ -4337,7 +4337,7 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:34:00](https://youtu.be/5IwyvXDUfHI?t=02h34m00s) Neuro appears \| Neuro x Evil
 - [02:37:36](https://youtu.be/5IwyvXDUfHI?t=02h37m36s)~ Raiding [Laimu](https://twitch.tv/limealicious)
 
-## I haven't started my script yet, but maybe chatting... ([24 Nov 2026](https://youtu.be/ur79NkA690g))
+## I haven't started my script yet, but maybe chatting with you all will provide some inspiration! ([24 Nov 2026](https://youtu.be/ur79NkA690g))
 
 - [00:00:00](https://youtu.be/ur79NkA690g?t=00h00m00s) *Don't Speak — No Doubt*
 - [00:04:29](https://youtu.be/ur79NkA690g?t=00h04m29s) *Kaleidoscope — Flower Face*
@@ -4351,3 +4351,5 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:39:05](https://youtu.be/ur79NkA690g?t=02h39m05s) **Art review**
 - [03:09:02](https://youtu.be/ur79NkA690g?t=03h09m02s) **3D stream**
 - [03:30:30](https://youtu.be/ur79NkA690g?t=03h30m30s)~ Raiding [DougDoug](https://twitch.tv/dougdoug)
+
+For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's Skyrim Journal'](https://docs.google.com/document/d/1HHKg4Z51XD4ib0UdJbsD0SgBnyMpSeGUFPDARFZPfko/edit?usp=sharing) project.
