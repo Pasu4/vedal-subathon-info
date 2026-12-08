@@ -4354,3 +4354,28 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [03:30:30](https://youtu.be/ur79NkA690g?t=03h30m30s)~ Raiding [DougDoug](https://twitch.tv/dougdoug)
 
 For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's Skyrim Journal'](https://docs.google.com/document/d/1HHKg4Z51XD4ib0UdJbsD0SgBnyMpSeGUFPDARFZPfko/edit?usp=sharing) project.
+
+## he cutest threat to humanity ([26 Nov 2026](https://youtu.be/VNnle8uoXiY))
+
+- [00:00:00](https://youtu.be/VNnle8uoXiY?t=00h00m00s) *Your face — Wisp*
+- [00:03:28](https://youtu.be/VNnle8uoXiY?t=00h03m28s) *Fascinator — MARETU*
+- [00:06:44](https://youtu.be/VNnle8uoXiY?t=00h06m44s) Evil appears \| **Just chatting**
+- [00:22:53](https://youtu.be/VNnle8uoXiY?t=00h22m53s) Drawing: Egg yolk
+- [00:29:18](https://youtu.be/VNnle8uoXiY?t=00h29m18s) Switch to forest scene \| American corner appears
+- [00:38:27](https://youtu.be/VNnle8uoXiY?t=00h38m27s) Drawing: Evil's ideal place to live
+- [00:59:32](https://youtu.be/VNnle8uoXiY?t=00h59m32s) Return to Evil's room
+- [01:00:10](https://youtu.be/VNnle8uoXiY?t=01h00m10s) **3D stream**
+- [01:00:44](https://youtu.be/VNnle8uoXiY?t=01h00m44s) Temporarily disappeared
+- [02:01:15](https://youtu.be/VNnle8uoXiY?t=02h01m15s) **Playing *Legally Distinct W•rdle***
+- [02:02:54](https://youtu.be/VNnle8uoXiY?t=02h02m54s) **Playing *Legally Distinct C•nnections***
+- [02:04:44](https://youtu.be/VNnle8uoXiY?t=02h04m44s) **Playing *Minesweeper*** (7x7, 7 flags)
+- [02:06:51](https://youtu.be/VNnle8uoXiY?t=02h06m51s) **Playing *Scrandle***
+- [02:15:50](https://youtu.be/VNnle8uoXiY?t=02h15m50s) **Playing *Krillion***
+- [02:17:40](https://youtu.be/VNnle8uoXiY?t=02h17m40s) **Just chatting**
+- [02:18:17](https://youtu.be/VNnle8uoXiY?t=02h18m17s) Drawing: Get well soon card for Vedal
+- [02:18:50](https://youtu.be/VNnle8uoXiY?t=02h18m50s) Drawing: Get worse soon card for Vedal
+- [02:20:17](https://youtu.be/VNnle8uoXiY?t=02h20m17s) Drawing: Pipes
+- [02:21:47](https://youtu.be/VNnle8uoXiY?t=02h21m47s) Cyberpunk outfit
+- [02:25:52](https://youtu.be/VNnle8uoXiY?t=02h25m52s) **Karaoke** \| *Stupid Horse — 100 gecs*
+- [02:30:35](https://youtu.be/VNnle8uoXiY?t=02h30m35s) **Art review**
+- [02:57:04](https://youtu.be/VNnle8uoXiY?t=02h57m04s)~ Raiding LilyPichu
