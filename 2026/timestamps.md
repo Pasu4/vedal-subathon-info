@@ -4336,3 +4336,18 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 
 - [02:34:00](https://youtu.be/5IwyvXDUfHI?t=02h34m00s) Neuro appears \| Neuro x Evil
 - [02:37:36](https://youtu.be/5IwyvXDUfHI?t=02h37m36s)~ Raiding [Laimu](https://twitch.tv/limealicious)
+
+## I haven't started my script yet, but maybe chatting... ([24 Nov 2026](https://youtu.be/ur79NkA690g))
+
+- [00:00:00](https://youtu.be/ur79NkA690g?t=00h00m00s) *Don't Speak — No Doubt*
+- [00:04:29](https://youtu.be/ur79NkA690g?t=00h04m29s) *Kaleidoscope — Flower Face*
+- [00:07:35](https://youtu.be/ur79NkA690g?t=00h07m35s) Neuro appears \| **Just chatting**
+- [00:10:55](https://youtu.be/ur79NkA690g?t=00h10m55s) Drawing: Leaf (temporarily obscured)
+- [01:06:12](https://youtu.be/ur79NkA690g?t=01h06m12s) Return to Neuro's room
+- [01:07:05](https://youtu.be/ur79NkA690g?t=01h07m05s) **Playing *The Elder Scrolls V: Skyrim***
+- [02:23:34](https://youtu.be/ur79NkA690g?t=02h23m34s) **Playing *Legally Distinct W•rdle***
+- [02:24:44](https://youtu.be/ur79NkA690g?t=02h24m44s) **Playing *Legally Distinct C•nnections***
+- [02:28:22](https://youtu.be/ur79NkA690g?t=02h28m22s) **Playing *Scrandle***
+- [02:39:05](https://youtu.be/ur79NkA690g?t=02h39m05s) **Art review**
+- [03:09:02](https://youtu.be/ur79NkA690g?t=03h09m02s) **3D stream**
+- [03:30:30](https://youtu.be/ur79NkA690g?t=03h30m30s)~ Raiding [DougDoug](https://twitch.tv/dougdoug)
