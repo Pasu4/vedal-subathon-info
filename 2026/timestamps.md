@@ -4347,6 +4347,7 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [01:07:05](https://youtu.be/ur79NkA690g?t=01h07m05s) **Playing *The Elder Scrolls V: Skyrim***
 - [02:23:34](https://youtu.be/ur79NkA690g?t=02h23m34s) **Playing *Legally Distinct W•rdle***
 - [02:24:44](https://youtu.be/ur79NkA690g?t=02h24m44s) **Playing *Legally Distinct C•nnections***
+- [02:25:47](https://youtu.be/ur79NkA690g?t=02h25m47s) **Playing *Minesweeper*** (7x7, 7 mines)
 - [02:28:22](https://youtu.be/ur79NkA690g?t=02h28m22s) **Playing *Scrandle***
 - [02:39:05](https://youtu.be/ur79NkA690g?t=02h39m05s) **Art review**
 - [03:09:02](https://youtu.be/ur79NkA690g?t=03h09m02s) **3D stream**
