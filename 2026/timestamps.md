@@ -4557,3 +4557,24 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:15:15](https://youtu.be/OvHGq5K6ZgQ?t=02h15m15s) Drawing: Arrow
 - [02:15:43](https://youtu.be/OvHGq5K6ZgQ?t=02h15m43s) Searching for raid target
 - [02:16:58](https://youtu.be/OvHGq5K6ZgQ?t=02h16m58s) Raiding [Shoomimi](https://twitch.tv/shoomimi)
+
+## Neuro-sama is an OFFICIALLY certified therapist - free sessions in the chat ([08 Dec 2026](https://youtu.be/uiSm2YhbCTc))
+
+- [00:00:00](https://youtu.be/uiSm2YhbCTc?t=00h00m00s) *Remote Control — WONDERFUL★OPPORTUNITY*
+- [00:05:08](https://youtu.be/uiSm2YhbCTc?t=00h05m08s) *The Ultimate Showdown of Ultimate Destiny — Lemon Demon*
+- [00:08:41](https://youtu.be/uiSm2YhbCTc?t=00h08m41s) Neuro appears \| **Just chatting** \| Location: Hotel room
+- [00:11:04](https://youtu.be/uiSm2YhbCTc?t=00h11m04s) Drawing: ???
+- [00:17:09](https://youtu.be/uiSm2YhbCTc?t=00h17m09s) Evil joins
+- [00:30:16](https://youtu.be/uiSm2YhbCTc?t=00h30m16s) Perspective changes, Neuro and Evil go on the beds
+- [01:07:36](https://youtu.be/uiSm2YhbCTc?t=01h07m36s) Evil leaves
+- [01:09:51](https://youtu.be/uiSm2YhbCTc?t=01h09m51s) Perspective changes
+- [01:11:39](https://youtu.be/uiSm2YhbCTc?t=01h11m39s) Playing *Legally Distinct W•rdle*
+- [01:13:49](https://youtu.be/uiSm2YhbCTc?t=01h13m49s) Playing *Legally Distinct C•nnections*
+- [01:18:37](https://youtu.be/uiSm2YhbCTc?t=01h18m37s) Playing *Krillion*
+- [01:21:28](https://youtu.be/uiSm2YhbCTc?t=01h21m28s) Playing *Scrandle*
+- [01:35:38](https://youtu.be/uiSm2YhbCTc?t=01h35m38s) Neuro presents *How to deal with being home alone?*
+- [01:53:37](https://youtu.be/uiSm2YhbCTc?t=01h53m37s) Location: Neuro's room
+- [01:53:51](https://youtu.be/uiSm2YhbCTc?t=01h53m51s) **Art review**
+- [02:23:48](https://youtu.be/uiSm2YhbCTc?t=02h23m48s) Drawing: Neuro's marbles
+- [02:24:52](https://youtu.be/uiSm2YhbCTc?t=02h24m52s) **3D stream**
+- [02:58:43](https://youtu.be/uiSm2YhbCTc?t=02h58m43s)~ Raiding [GX Aura](https://twitch.tv/gx_aura)
