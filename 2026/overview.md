@@ -193,7 +193,7 @@ Participants are ordered by the time they appeared on stream.
 | [22 Nov 2026](https://youtu.be/uME8Uo70Ut0) | BOMBANANA! w/@cerberVT                                              | Gaming collab         | Neuro, Evil, Cerber                   | [Shoomimi](https://twitch.tv/shoomimi)
 | [23 Nov 2026](https://youtu.be/fn7V3t9P8s0) | secret testing                                                      | Watchalong            | Neuro                                 | -
 | [24 Nov 2026](https://youtu.be/ur79NkA690g) | I haven't started my script yet, but maybe chatting...              | Just chatting         | Neuro                                 | [DougDoug](https://twitch.tv/dougdoug)
-| [26 Nov 2026](https://youtu.be/VNnle8uoXiY) | he cutest threat to humanity                                        | Just chatting         | Evil, corner                          | [LilyPichu](https://twitch.tv/lilypichu)
+| [26 Nov 2026](https://youtu.be/VNnle8uoXiY) | he cutest threat to humanity                                        | Just chatting         | Evil                                  | [LilyPichu](https://twitch.tv/lilypichu)
 | [28 Nov 2026](https://youtu.be/fL-272m3Lyw) | UNBELIEVABLE!!! NEURO AND EVIL IN A PARK                            | Just chatting         | Neuro, Evil                           | [Vei](https://twitch.tv/vei)
 
 ## Participants
@@ -229,7 +229,6 @@ List of people who appeared on stream in 2026 as they are listed in the timestam
 | [Ywuria](https://twitch.tv/ywuria)                            | [10-30](https://youtu.be/rVKN_DaHmIA)
 | [AmaLee](https://twitch.tv/amalee)                            | [11-14](https://youtu.be/_5r-XJZfMk4)
 | [Matara](https://twitch.tv/matarakan)                         | [11-14](https://youtu.be/_5r-XJZfMk4)
-| corner                                                        | [11-26](https://youtu.be/VNnle8uoXiY)
 
 ## Recurring content
 
