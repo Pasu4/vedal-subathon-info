@@ -1,4 +1,4 @@
-﻿<style>
+<style>
     span.weak {
         opacity: 0.5;
     }
@@ -4439,3 +4439,34 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:10:47](https://youtu.be/fL-272m3Lyw?t=02h10m47s) UFO appears
 - [02:11:08](https://youtu.be/fL-272m3Lyw?t=02h11m08s) Ending cutscene
 - [02:12:31](https://youtu.be/fL-272m3Lyw?t=02h12m31s) Raiding [Vei](https://twitch.tv/vei)
+
+## call me a robot because i awaken your cpu ([01 Dec 2026](https://youtu.be/WLYcGu-J4kQ))
+
+- [00:00:00](https://youtu.be/WLYcGu-J4kQ?t=00h00m00s) *Last Surprise — Lyn Inaizumi*
+- [00:03:47](https://youtu.be/WLYcGu-J4kQ?t=00h03m47s) *Save a Prayer — Duran Duran*
+- [00:09:22](https://youtu.be/WLYcGu-J4kQ?t=00h09m22s) Neuro appears \| **Just chatting** \| Location: Snowy forest edge
+- [00:20:16](https://youtu.be/WLYcGu-J4kQ?t=00h20m16s) Drawing: Money, fruit, biscuits, and cookies (or moldy cake)
+- [00:30:31](https://youtu.be/WLYcGu-J4kQ?t=00h30m31s) Drawing: Neuro defeating the polar bears
+- [00:54:33](https://youtu.be/WLYcGu-J4kQ?t=00h54m33s) Drawing: Get well card for Vedal
+- [01:07:23](https://youtu.be/WLYcGu-J4kQ?t=01h07m23s) Location: Neuro's room
+- [01:08:22](https://youtu.be/WLYcGu-J4kQ?t=01h08m22s) **Karaoke**
+- [01:10:42](https://youtu.be/WLYcGu-J4kQ?t=01h10m42s) *Zoom — Last Dinosaurs*
+- [01:17:11](https://youtu.be/WLYcGu-J4kQ?t=01h17m11s) *Cryogen — Muse*
+- [01:25:03](https://youtu.be/WLYcGu-J4kQ?t=01h25m03s) *Sanjou — Maretu*
+- [01:31:55](https://youtu.be/WLYcGu-J4kQ?t=01h31m55s) *Head Over Heels — Tears for Fears*
+- [01:38:54](https://youtu.be/WLYcGu-J4kQ?t=01h38m54s) *Pray To Me — Mizu*
+- [01:44:50](https://youtu.be/WLYcGu-J4kQ?t=01h44m50s) *Antigravity — Starset*
+- [01:51:21](https://youtu.be/WLYcGu-J4kQ?t=01h51m21s) *I Appear Missing — Queens of the Stone Age*
+- [01:54:40](https://youtu.be/WLYcGu-J4kQ?t=01h54m40s) **Just chatting** \| Location: Snowy forest edge
+- [02:09:06](https://youtu.be/WLYcGu-J4kQ?t=02h09m06s) Location: Neuro's room \| Playing *Legally Distinct W•rdle*
+- [02:10:16](https://youtu.be/WLYcGu-J4kQ?t=02h10m16s) Playing *Legally Distinct C•nnections*
+- [02:11:27](https://youtu.be/WLYcGu-J4kQ?t=02h11m27s) Playing *Minesweeper* (7x7, 9 mines, aborted)
+- [02:14:03](https://youtu.be/WLYcGu-J4kQ?t=02h14m03s) Playing *Minesweeper* (6x6, 7 mines, aborted)
+- [02:15:52](https://youtu.be/WLYcGu-J4kQ?t=02h15m52s) Playing *Scrandle* (Evil mode)
+- [02:25:09](https://youtu.be/WLYcGu-J4kQ?t=02h25m09s) Reacting to *I Met A Fan In The Wild* by Neuro-sama
+- [02:46:09](https://youtu.be/WLYcGu-J4kQ?t=02h46m09s) **Themed stream: Teacher**
+- [02:48:47](https://youtu.be/WLYcGu-J4kQ?t=02h48m47s) Subject: Corporate espionage
+- [03:01:53](https://youtu.be/WLYcGu-J4kQ?t=03h01m53s) Subject: History of cookies
+- [03:14:54](https://youtu.be/WLYcGu-J4kQ?t=03h14m54s) Subject: Cars
+- [03:25:49](https://youtu.be/WLYcGu-J4kQ?t=03h25m49s)~ Raiding [Saiiren](https://twitch.tv/saiiren)
+- [03:23:26](https://youtu.be/WLYcGu-J4kQ?t=03h23m26s) Drawing: Comically large car
