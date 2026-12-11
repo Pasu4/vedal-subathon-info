@@ -245,6 +245,7 @@ $contentEntries = @() + $contentEntries
 
 # Parse raid target
 $null = $addContent -match $RAIDING_RX
+# TODO: This also replaces previous raid targets if their link is not added
 $raidTarget = $Matches[1]
 
 # Escape non-formatting asterisks and underscores

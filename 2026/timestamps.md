@@ -1,4 +1,4 @@
-<style>
+﻿<style>
     span.weak {
         opacity: 0.5;
     }
@@ -4414,7 +4414,7 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:21:47](https://youtu.be/VNnle8uoXiY?t=02h21m47s) Cyberpunk outfit
 - [02:25:52](https://youtu.be/VNnle8uoXiY?t=02h25m52s) **Karaoke** \| *Stupid Horse — 100 gecs*
 - [02:30:35](https://youtu.be/VNnle8uoXiY?t=02h30m35s) **Art review**
-- [02:57:04](https://youtu.be/VNnle8uoXiY?t=02h57m04s)~ Raiding [Shoomimi](https://twitch.tv/shoomimi)
+- [02:57:04](https://youtu.be/VNnle8uoXiY?t=02h57m04s)~ Raiding [LilyPichu](https://twitch.tv/lilypichu)
 
 ## UNBELIEVABLE!!! NEURO AND EVIL IN A PARK ([28 Nov 2026](https://youtu.be/fL-272m3Lyw))
 
@@ -4438,4 +4438,4 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:08:40](https://youtu.be/fL-272m3Lyw?t=02h08m40s)~ Night falls, it becomes scary
 - [02:10:47](https://youtu.be/fL-272m3Lyw?t=02h10m47s) UFO appears
 - [02:11:08](https://youtu.be/fL-272m3Lyw?t=02h11m08s) Ending cutscene
-- [02:12:31](https://youtu.be/fL-272m3Lyw?t=02h12m31s) Raiding Vei
+- [02:12:31](https://youtu.be/fL-272m3Lyw?t=02h12m31s) Raiding [Vei](https://twitch.tv/vei)
