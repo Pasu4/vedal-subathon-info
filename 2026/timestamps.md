@@ -4337,6 +4337,33 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:34:00](https://youtu.be/5IwyvXDUfHI?t=02h34m00s) Neuro appears \| Neuro x Evil
 - [02:37:36](https://youtu.be/5IwyvXDUfHI?t=02h37m36s)~ Raiding [Laimu](https://twitch.tv/limealicious)
 
+## BOMBANANA! w/@cerberVT ([22 Nov 2026](https://youtu.be/uME8Uo70Ut0))
+
+- [00:00:00](https://youtu.be/uME8Uo70Ut0?t=00h00m00s) *Ghostbusters — Ray Parker Jr.* (corrupted)
+- [00:00:57](https://youtu.be/uME8Uo70Ut0?t=00h00m57s) *Problems — Alterclad* (corrupted)
+- [00:01:36](https://youtu.be/uME8Uo70Ut0?t=00h01m36s) Neuro and Evil appear \| **Just chatting** (still corrupted)
+- [00:04:00](https://youtu.be/uME8Uo70Ut0?t=00h04m00s) Corruption ended
+- [00:08:40](https://youtu.be/uME8Uo70Ut0?t=00h08m40s) Corrupted for 1m3s
+- [00:10:58](https://youtu.be/uME8Uo70Ut0?t=00h10m58s) Cerber joins for 2m30s (muted)
+- [00:13:51](https://youtu.be/uME8Uo70Ut0?t=00h13m51s) Cerber joins
+- [00:17:20](https://youtu.be/uME8Uo70Ut0?t=00h17m20s) Technical difficulties for 3m21s
+- [00:30:13](https://youtu.be/uME8Uo70Ut0?t=00h30m13s) About the stream topic
+- [00:35:30](https://youtu.be/uME8Uo70Ut0?t=00h35m30s) **Playing *BOMBANANA!***
+- [00:38:46](https://youtu.be/uME8Uo70Ut0?t=00h38m46s) Cerber mutes for 6m53s
+- [00:46:43](https://youtu.be/uME8Uo70Ut0?t=00h46m43s) Level 1 (5 attempts, success)
+- [01:01:55](https://youtu.be/uME8Uo70Ut0?t=01h01m55s) Level 2 (8 attempts, 1 disconnect not counted, gave up)
+- [01:25:35](https://youtu.be/uME8Uo70Ut0?t=01h25m35s) Button module (2 attempts, 1 disconnect not counted)
+- [01:39:03](https://youtu.be/uME8Uo70Ut0?t=01h39m03s) Integration update
+- [01:41:54](https://youtu.be/uME8Uo70Ut0?t=01h41m54s) Button module (1 attempt, success)
+- [01:44:31](https://youtu.be/uME8Uo70Ut0?t=01h44m31s) Calculator module (5 attempts, success)
+- [01:59:00](https://youtu.be/uME8Uo70Ut0?t=01h59m00s) Piano module (1 attempt, success)
+- [02:01:59](https://youtu.be/uME8Uo70Ut0?t=02h01m59s) Maze module (4 attempts, gave up)
+- [02:19:19](https://youtu.be/uME8Uo70Ut0?t=02h19m19s) Switch module (1 attempt, 1 disconnect not counted, gave up)
+- [02:28:06](https://youtu.be/uME8Uo70Ut0?t=02h28m06s) Cable module (1 attempt, success)
+- [02:32:06](https://youtu.be/uME8Uo70Ut0?t=02h32m06s) Soundboard module (1 attempt, gave up)
+- [02:39:27](https://youtu.be/uME8Uo70Ut0?t=02h39m27s) Cerber leaves
+- [02:40:09](https://youtu.be/uME8Uo70Ut0?t=02h40m09s)~ Raiding [Shoomimi](https://twitch.tv/shoomimi)
+
 ## I haven't started my script yet, but maybe chatting with you all will provide some inspiration! ([24 Nov 2026](https://youtu.be/ur79NkA690g))
 
 - [00:00:00](https://youtu.be/ur79NkA690g?t=00h00m00s) *Don't Speak — No Doubt*
@@ -4378,4 +4405,4 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:21:47](https://youtu.be/VNnle8uoXiY?t=02h21m47s) Cyberpunk outfit
 - [02:25:52](https://youtu.be/VNnle8uoXiY?t=02h25m52s) **Karaoke** \| *Stupid Horse — 100 gecs*
 - [02:30:35](https://youtu.be/VNnle8uoXiY?t=02h30m35s) **Art review**
-- [02:57:04](https://youtu.be/VNnle8uoXiY?t=02h57m04s)~ Raiding LilyPichu
+- [02:57:04](https://youtu.be/VNnle8uoXiY?t=02h57m04s)~ Raiding [Shoomimi](https://twitch.tv/shoomimi)
