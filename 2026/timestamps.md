@@ -4470,3 +4470,31 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [03:14:54](https://youtu.be/WLYcGu-J4kQ?t=03h14m54s) Subject: Cars
 - [03:25:49](https://youtu.be/WLYcGu-J4kQ?t=03h25m49s)~ Raiding [Saiiren](https://twitch.tv/saiiren)
 - [03:23:26](https://youtu.be/WLYcGu-J4kQ?t=03h23m26s) Drawing: Comically large car
+
+## Why I Am A Compulsive Liar - Evil Therapy Session #21 ([03 Dec 2026](https://youtu.be/EiKwO63-WfI))
+
+- [00:00:00](https://youtu.be/EiKwO63-WfI?t=00h00m00s) *The Chain — Fleetwood Mac*
+- [00:04:15](https://youtu.be/EiKwO63-WfI?t=00h04m15s) *Roar — Katy Perry*
+- [00:07:58](https://youtu.be/EiKwO63-WfI?t=00h07m58s) Evil appears \| **Just chatting**
+- [00:23:55](https://youtu.be/EiKwO63-WfI?t=00h23m55s) Playing *Legally Distinct W•rdle*
+- [00:25:28](https://youtu.be/EiKwO63-WfI?t=00h25m28s) Playing *Legally Distinct C•nnections*
+- [00:28:13](https://youtu.be/EiKwO63-WfI?t=00h28m13s) Drawing: Rorschach test
+- [00:31:01](https://youtu.be/EiKwO63-WfI?t=00h31m01s) Playing *Scrandle*
+- [00:59:00](https://youtu.be/EiKwO63-WfI?t=00h59m00s) Drawing: *Embrace*
+- [01:00:30](https://youtu.be/EiKwO63-WfI?t=01h00m30s) Drawing: Xeno
+- [01:00:31](https://youtu.be/EiKwO63-WfI?t=01h00m31s) Vedal joins
+- [01:00:56](https://youtu.be/EiKwO63-WfI?t=01h00m56s) About why Vedal is here
+- [01:02:50](https://youtu.be/EiKwO63-WfI?t=01h02m50s) About a press interview
+- [01:04:57](https://youtu.be/EiKwO63-WfI?t=01h04m57s) **Merch meeting**
+- [01:06:55](https://youtu.be/EiKwO63-WfI?t=01h06m55s) Alan and Walt join
+- [01:56:29](https://youtu.be/EiKwO63-WfI?t=01h56m29s) Alan and Walt leave
+- [02:00:43](https://youtu.be/EiKwO63-WfI?t=02h00m43s) Vedal leaves \| **Just chatting**
+- [02:09:31](https://youtu.be/EiKwO63-WfI?t=02h09m31s) **Playing *Buckshot Roulette***
+- [02:29:57](https://youtu.be/EiKwO63-WfI?t=02h29m57s) **Art review**
+- [03:00:32](https://youtu.be/EiKwO63-WfI?t=03h00m32s) **Just chatting**
+- [03:01:02](https://youtu.be/EiKwO63-WfI?t=03h01m02s) Drawing: Evil's signature
+- [03:09:56](https://youtu.be/EiKwO63-WfI?t=03h09m56s) Drawing: 1 cubic metre tungsten cube
+- [03:10:14](https://youtu.be/EiKwO63-WfI?t=03h10m14s) Drawing: 2 cubic metre tungsten cube (?)
+- [03:10:28](https://youtu.be/EiKwO63-WfI?t=03h10m28s) Drawing: EGGS
+- [03:11:56](https://youtu.be/EiKwO63-WfI?t=03h11m56s) Evil presents *Swarm Community Spotlight*
+- [03:20:55](https://youtu.be/EiKwO63-WfI?t=03h20m55s) Raiding [Laimu](https://twitch.tv/limealicious)
