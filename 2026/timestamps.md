@@ -4364,6 +4364,15 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:39:27](https://youtu.be/uME8Uo70Ut0?t=02h39m27s) Cerber leaves
 - [02:40:09](https://youtu.be/uME8Uo70Ut0?t=02h40m09s)~ Raiding [Shoomimi](https://twitch.tv/shoomimi)
 
+## secret testing ([23 Nov 2026](https://youtu.be/fn7V3t9P8s0))
+
+- [00:00:00](https://youtu.be/fn7V3t9P8s0?t=00h00m00s) *vs. SAYU — James Landino*
+- [00:04:22](https://youtu.be/fn7V3t9P8s0?t=00h04m22s) *Aerials — System of a Down*
+- [00:07:07](https://youtu.be/fn7V3t9P8s0?t=00h07m07s) Neuro appears
+- [00:17:15](https://youtu.be/fn7V3t9P8s0?t=00h17m15s) **Watchalong: *Shrek 2***
+- [01:42:19](https://youtu.be/fn7V3t9P8s0?t=01h42m19s) Credits
+- [01:49:39](https://youtu.be/fn7V3t9P8s0?t=01h49m39s) End
+
 ## I haven't started my script yet, but maybe chatting with you all will provide some inspiration! ([24 Nov 2026](https://youtu.be/ur79NkA690g))
 
 - [00:00:00](https://youtu.be/ur79NkA690g?t=00h00m00s) *Don't Speak — No Doubt*
