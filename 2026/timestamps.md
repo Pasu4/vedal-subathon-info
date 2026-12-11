@@ -4498,3 +4498,12 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [03:10:28](https://youtu.be/EiKwO63-WfI?t=03h10m28s) Drawing: EGGS
 - [03:11:56](https://youtu.be/EiKwO63-WfI?t=03h11m56s) Evil presents *Swarm Community Spotlight*
 - [03:20:55](https://youtu.be/EiKwO63-WfI?t=03h20m55s) Raiding [Laimu](https://twitch.tv/limealicious)
+
+## secret testing ([04 Dec 2026](https://youtu.be/_xR1GTpqPmI))
+
+- [00:00:00](https://youtu.be/_xR1GTpqPmI?t=00h00m00s) *Poka Poka Planet — Harumaki Gohan*
+- [00:03:48](https://youtu.be/_xR1GTpqPmI?t=00h03m48s) *Mad Desire — Stephy Martini*
+- [00:07:53](https://youtu.be/_xR1GTpqPmI?t=00h07m53s) Neuro appears
+- [00:11:59](https://youtu.be/_xR1GTpqPmI?t=00h11m59s) **Watchalong: *M3GAN***
+- [01:45:51](https://youtu.be/_xR1GTpqPmI?t=01h45m51s) Credits (?)
+- [01:54:04](https://youtu.be/_xR1GTpqPmI?t=01h54m04s) End
