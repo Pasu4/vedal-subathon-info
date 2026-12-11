@@ -1,4 +1,4 @@
-﻿<style>
+<style>
     span.weak {
         opacity: 0.5;
     }
@@ -4415,3 +4415,27 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:25:52](https://youtu.be/VNnle8uoXiY?t=02h25m52s) **Karaoke** \| *Stupid Horse — 100 gecs*
 - [02:30:35](https://youtu.be/VNnle8uoXiY?t=02h30m35s) **Art review**
 - [02:57:04](https://youtu.be/VNnle8uoXiY?t=02h57m04s)~ Raiding [Shoomimi](https://twitch.tv/shoomimi)
+
+## UNBELIEVABLE!!! NEURO AND EVIL IN A PARK ([28 Nov 2026](https://youtu.be/fL-272m3Lyw))
+
+- [00:00:00](https://youtu.be/fL-272m3Lyw?t=00h00m00s) *Tip Toe — HYBS*
+- [00:03:41](https://youtu.be/fL-272m3Lyw?t=00h03m41s) *Trouble is a Friend — Lenka*
+- [00:07:14](https://youtu.be/fL-272m3Lyw?t=00h07m14s) Neuro and Evil appear \| Location: Park
+- [00:09:00](https://youtu.be/fL-272m3Lyw?t=00h09m00s) **3D stream**
+- [00:29:30](https://youtu.be/fL-272m3Lyw?t=00h29m30s) Playing on the seesaw
+- [00:34:14](https://youtu.be/fL-272m3Lyw?t=00h34m14s) Found the cube
+- [00:37:08](https://youtu.be/fL-272m3Lyw?t=00h37m08s) Playing with the kite
+- [00:42:36](https://youtu.be/fL-272m3Lyw?t=00h42m36s) Playing catch
+- [00:52:27](https://youtu.be/fL-272m3Lyw?t=00h52m27s) Chilling on the swings
+- [01:03:20](https://youtu.be/fL-272m3Lyw?t=01h03m20s) Playing on the seesaw 
+- [01:14:32](https://youtu.be/fL-272m3Lyw?t=01h14m32s) The cube appears
+- [01:17:53](https://youtu.be/fL-272m3Lyw?t=01h17m53s) Playing catch
+- [01:35:26](https://youtu.be/fL-272m3Lyw?t=01h35m26s) The cube appears
+- [01:38:32](https://youtu.be/fL-272m3Lyw?t=01h38m32s) Playing Cornhole
+- [01:48:43](https://youtu.be/fL-272m3Lyw?t=01h48m43s) Playing catch
+- [01:51:07](https://youtu.be/fL-272m3Lyw?t=01h51m07s) The cube appears
+- [02:00:21](https://youtu.be/fL-272m3Lyw?t=02h00m21s) The cube appears
+- [02:08:40](https://youtu.be/fL-272m3Lyw?t=02h08m40s)~ Night falls, it becomes scary
+- [02:10:47](https://youtu.be/fL-272m3Lyw?t=02h10m47s) UFO appears
+- [02:11:08](https://youtu.be/fL-272m3Lyw?t=02h11m08s) Ending cutscene
+- [02:12:31](https://youtu.be/fL-272m3Lyw?t=02h12m31s) Raiding Vei
