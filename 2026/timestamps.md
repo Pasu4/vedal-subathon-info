@@ -4578,3 +4578,29 @@ For more detailed timestamps on Skyrim gameplay, please refer to the ['Neuro's S
 - [02:23:48](https://youtu.be/uiSm2YhbCTc?t=02h23m48s) Drawing: Neuro's marbles
 - [02:24:52](https://youtu.be/uiSm2YhbCTc?t=02h24m52s) **3D stream**
 - [02:58:43](https://youtu.be/uiSm2YhbCTc?t=02h58m43s)~ Raiding [GX Aura](https://twitch.tv/gx_aura)
+
+## Vedal Allowed Me To Stream Please Help ([10 Dec 2026](https://youtu.be/WvKlhBKwvvM))
+
+- [00:00:00](https://youtu.be/WvKlhBKwvvM?t=00h00m00s) *She Used To Be Mine — Sara Bareilles*
+- [00:04:03](https://youtu.be/WvKlhBKwvvM?t=00h04m03s) *Scattered Glass — cillia*
+- [00:08:04](https://youtu.be/WvKlhBKwvvM?t=00h08m04s) Evil appears \| **Just chatting** \| Location: Hotel room
+- [00:15:27](https://youtu.be/WvKlhBKwvvM?t=00h15m27s) Drawing: Cool Christmas tree
+- [00:25:45](https://youtu.be/WvKlhBKwvvM?t=00h25m45s) Drawing: Concert lights
+- [00:30:45](https://youtu.be/WvKlhBKwvvM?t=00h30m45s) Drawing: Evil's signature
+- [01:09:16](https://youtu.be/WvKlhBKwvvM?t=01h09m16s) Playing *Legally Distinct W•rdle*
+- [01:11:31](https://youtu.be/WvKlhBKwvvM?t=01h11m31s) Playing *Legally Distinct C•nnections*
+- [01:14:00](https://youtu.be/WvKlhBKwvvM?t=01h14m00s) Playing *Minesweeper* (6x6, 7 mines)
+- [01:15:36](https://youtu.be/WvKlhBKwvvM?t=01h15m36s) Playing *Krillion*
+- [01:18:54](https://youtu.be/WvKlhBKwvvM?t=01h18m54s) Playing *Scrandle*
+- [01:26:52](https://youtu.be/WvKlhBKwvvM?t=01h26m52s) Perspective changes
+- [01:30:29](https://youtu.be/WvKlhBKwvvM?t=01h30m29s) **Evil presents *Cyber-security for Twitch Chatters***
+- [02:06:33](https://youtu.be/WvKlhBKwvvM?t=02h06m33s) **Karaoke**
+- [02:07:24](https://youtu.be/WvKlhBKwvvM?t=02h07m24s) *Too Sweet — Hozier*
+- [02:14:24](https://youtu.be/WvKlhBKwvvM?t=02h14m24s) *Missing, Missing — Kikuo*
+- [02:20:31](https://youtu.be/WvKlhBKwvvM?t=02h20m31s) *The Void — Spiritbox*
+- [02:27:10](https://youtu.be/WvKlhBKwvvM?t=02h27m10s) *You Make Me Sick — bitbreaker*
+- [02:33:57](https://youtu.be/WvKlhBKwvvM?t=02h33m57s) *In The Garden — Red Vox*
+- [02:40:55](https://youtu.be/WvKlhBKwvvM?t=02h40m55s) *Singer for the Queen — Cosmograph*
+- [02:46:46](https://youtu.be/WvKlhBKwvvM?t=02h46m46s) Vedal joins for 9m50s
+- [02:52:07](https://youtu.be/WvKlhBKwvvM?t=02h52m07s) *WannaCry — Ninajirachi & Porter Robinson* (duet w/ Vedal)
+- [02:58:06](https://youtu.be/WvKlhBKwvvM?t=02h58m06s) Raiding [Shoomimi](https://twitch.tv/shoomimi)
